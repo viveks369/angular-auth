@@ -1,0 +1,7 @@
+<form [(ngForm)] = "signupForm">
+    <input type="text" placeholder="firstname" [(ngModel)] = "firstname">
+    <input type="text" placeholder="lastname" [(ngModel)] = "lastname">
+    <input type="text" placeholder="Email" [(ngModel)] ="email">
+    <input type="text" placeholder="Password" [(ngModel)] ="password">
+    <button type="submit" (click)="registeruser()">Signup</button>
+</form>
